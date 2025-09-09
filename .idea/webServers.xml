@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="cec670d1-a9d2-4bc3-9bca-91027aeb5115" name="run-2023-q2.eopa.ru" url="https://run-2023-q2.eopa.ru/">
+        <fileTransfer rootFolder="/data/www/test/run-2023-q2.eopa.ru" accessType="SFTP" host="176.120.29.238" port="45323" sshConfigId="45680d31-2232-425a-97b1-7dbd7ab373ed" sshConfig="h4/d4mwww" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" connections="3" passiveMode="true" shareSSLContext="true" isUseRsync="true" />
+          </advancedOptions>
+        </fileTransfer>
+        <option name="numberOfConnections" value="3" />
+      </webServer>
+    </option>
+  </component>
+</project>
